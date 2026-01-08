@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | مطور تطبيقات</title>
+  
+  
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Cairo', sans-serif; background:#0a0a0a; color:#f5f5f5; line-height:1.6; scroll-behavior:smooth; }
+
+    a { text-decoration:none; color:inherit; }
+
+    .container { max-width:1100px; margin:auto; padding:0 20px; }
+
+    
+    nav {
+      display:flex; justify-content:space-between; align-items:center; padding:15px 0; 
+      position:fixed; width:100%; top:0; background:rgba(0,0,0,0.85); z-index:100; border-bottom:1px solid #222;
+    }
+    nav .logo { font-weight:700; font-size:24px; color:#eab308; }
+    nav .links a { margin-left:20px; color:#aaa; transition:0.3s; }
+    nav .links a:hover { color:#fff; }
+    .btn { background:#eab308; color:#000; padding:8px 20px; border-radius:50px; font-weight:600; transition:0.3s; }
+    .btn:hover { opacity:0.9; }
+
+    
+    .hero { min-height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding-top:100px; }
+    .avatar { width:140px; height:140px; border-radius:50%; border:4px solid rgba(234,179,8,0.4); margin-bottom:30px; object-fit:cover; }
+    .hero h1 { font-size:50px; margin-bottom:15px; }
+    .hero h1 span { color:#eab308; }
+    .hero p { max-width:600px; margin:0 auto 30px; color:#aaa; font-size:18px; }
+    .hero-actions { display:flex; gap:15px; flex-wrap:wrap; justify-content:center; }
+
+    
+    section { padding:80px 0; }
+    h2.section-title { text-align:center; font-size:36px; margin-bottom:50px; }
+
+    
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .card, .project { background:#111; border:1px solid #222; border-radius:15px; padding:25px; transition:0.3s; }
+    .card:hover, .project:hover { border-color:#eab308; transform:translateY(-3px); }
+    .card h3, .project h3 { font-size:20px; margin:15px 0; }
+    .card p, .project p { color:#aaa; line-height:1.6; }
+    .project span { color:#eab308; font-size:14px; font-weight:500; display:block; margin-bottom:5px; }
+    .project img { width:100%; border-radius:12px; margin-bottom:12px; transition: transform 0.3s; }
+    .project:hover img { transform:scale(1.05); }
+    .project a { color:#facc15; margin-right:10px; }
+    .project a:hover { text-decoration:underline; }
+
+  
+    .contact { background:#111; border:1px solid #222; border-radius:20px; padding:50px 25px; max-width:700px; margin:auto; text-align:center; }
+    .contact p { color:#aaa; margin:20px auto; max-width:400px; }
+
+    
+    footer { text-align:center; padding:25px 0; border-top:1px solid #222; color:#777; }
+
+    @media(max-width:768px){
+      nav .links { display:none; }
+      .hero h1 { font-size:36px; }
+      .hero-actions { flex-direction:column; }
+    }
+  </style>
+</head>
+
+<body>
+
+
+<nav class="navbar">
+  <div class="container nav-inner">
+    <div class="logo">Portfolio</div>
+    <div class="links">
+      <a href="#about">عني</a>
+      <a href="#services">الخدمات</a>
+      <a href="#projects">المشاريع</a>
+      <a href="#contact">تواصل</a>
+    </div>
+    
+  </div>
+</nav>
+
+<style>
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(10,10,10,0.7);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  z-index: 100;
+  transition: all 0.3s ease;
+}
+
+.nav-inner {
+  max-width: 1200px;
+  margin: auto;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  background: linear-gradient(135deg,#eab308,#facc15);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.links a {
+  margin-left: 25px;
+  color: #aaa;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.links a:hover {
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.btn {
+  background: #eab308;
+  color: #000;
+  padding: 8px 22px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .links { display: none; }
+  .btn { padding: 6px 18px; font-size:14px; }
+}
+</style>
+
+
+
+<section class="hero" id="about">
+  <div class="container">
+    <img src="images/photo.png" class="avatar" alt="profile">
+    <h1>مرحباً، أنا <span>بولقميحات معتز بالله</span></h1>
+    <p>أطور تطبيقات Android و Flutter(Dart)، أعمل بالـ Python و C++، ولدي بعض خبرة في التصميم الهندسي باستخدام AutoCAD.</p>
+    <p>متحصل على licence في automatique</p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn">مشاريعي</a>
+      <a href="#contact" class="btn" style="background:#111; border:1px solid #eab308; color:#eab308;">تواصل معي</a>
+    </div>
+  </div>
+</section>
+
+
+<section id="services">
+  <div class="container">
+    <h2 class="section-title">الخدمات</h2>
+    <div class="grid">
+      
+      <!-- خدمة Android -->
+      <div class="card">
+        <div class="service-header">
+          <div class="service-icon">📱</div>
+          <h3>تطبيقات Android</h3>
+        </div>
+        <p>تصميم وتطوير تطبيقات أندرويد حديثة وسريعة مع واجهة مستخدم واضحة.</p>
+      </div>
+
+      <!-- خدمة Flutter -->
+      <div class="card">
+        <div class="service-header">
+          <div class="service-icon">🦋</div>
+          <h3>Flutter</h3>
+        </div>
+        <p>تطوير تطبيقات متعددة المنصات بنفس الكود لتوفير الوقت والجهد.</p>
+      </div>
+
+      <!-- خدمة Python/C++ -->
+      <div class="card">
+        <div class="service-header">
+          <div class="service-icon">🐍</div>
+          <h3>c++ / Python</h3>
+        </div>
+        <p>برمجة سكربتات وأتمتة وحلول ذكية لمشاريعك.</p>
+      </div>
+
+      <!-- خدمة AutoCAD -->
+      <div class="card">
+        <div class="service-header">
+          <div class="service-icon">📐</div>
+          <h3>AutoCAD</h3>
+        </div>
+        <p>تصميم مخططات هندسية ورسومات دقيقة لمشاريعك الهندسية.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+/* أيقونة الخدمة + الاسم أفقياً */
+.service-header {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* المسافة بين الأيقونة والنص */
+  margin-bottom: 12px;
+}
+
+.service-icon {
+  width: 40px;
+  height: 40px;
+  background: rgba(234,179,8,0.1);
+  color: #eab308;
+  font-size: 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+}
+</style>
+
+
+<section id="projects">
+  <div class="container">
+    <h2 class="section-title">أبرز المشاريع</h2>
+    <div class="grid">
+
+      <div class="project">
+        
+        <span>Android / Flutter</span>
+        <h3>تطبيق الجواب بصح أو غلط</h3>
+        <p>تطبيق تعليمي تفاعلي يعتمد على أسئلة متعددة الاختيارات مع عرض النتائج مباشرة.</p>
+        <p><strong>التقنيات:</strong> Flutter / Dart</p>
+        <p><strong>روابط:</strong> 
+          <a href="https://github.com/username/quiz-app" target="_blank">GitHub</a>
+          <h4>ملاحظة : حدث لي مشكل اثناء رفع المشروع من flutter الى github اتصل بي لازودك بالتفاصيل</h4>
+        </p>
+      </div>
+
+      <div class="project">
+        
+        <span>Android/ Flutter</span>
+        <h3>لعبة بسيطة</h3>
+        <p>لعبة تعليمية لتعليم أساسيات البرمجة والمنطق بطريقة ممتعة.</p>
+        <p><strong>التقنيات:</strong> Flutter</p>
+        <p><strong>روابط:</strong> 
+          <a href="https://github.com/username/simple-game" target="_blank">GitHub</a>
+          <h4>ملاحظة : حدث لي مشكل اثناء رفع المشروع من flutter الى github اتصل بي لازودك بالتفاصيل</h4>
+        </p>
+      </div>
+
+      <div class="project">
+        
+        <span>Flet/python</span>
+        <h3>تطبيق حساب معدل</h3>
+        <p>تطبيق لحساب المعدلات الأكاديمية بسهولة وسرعة مع واجهة بسيطة ونتائج دقيقة.</p>
+        <p><strong>التقنيات:</strong> Flutter</p>
+        <p><strong>روابط:</strong> 
+          <a href="https://github.com/Mo3taz520/moy-calcule" target="_blank">GitHub</a>
+          
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="contact">
+  <div class="container">
+    <div class="contact">
+      <h2 class="section-title">تواصل معي</h2>
+      <p>لديك فكرة أو مشروع؟ لننقله إلى الواقع معاً.</p>
+      
+      
+      <p><strong>البريد الإلكتروني:</strong> <a >mo3tazrma@gmail.com</a></p>
+      <p><strong>الهاتف:</strong> <a >0669485622</a></p>
+      
+      <a href="mo3tazrma@gmail.com" class="btn">راسلني الآن</a>
+    </div>
+  </div>
+</section>
+
+
+<footer>
+  © 2026 جميع الحقوق محفوظة
+</footer>
